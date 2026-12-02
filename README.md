@@ -1,9 +1,9 @@
-# Projeto Mobilidade Urbana
+# Projeto Moda e personalidade
 
 Landing page didática com vídeo (Canva), formulário (Google Forms), PDF e LGPD.
 
 ## Link público do projeto
-https://seu-usuario.github.io/projeto-mobilidade/
+[https://seu-usuario.github.io/projeto-mobilidade/](https://nadsoncs4.github.io/projeto-canva/)
 
 ## Estrutura
 - index.html
